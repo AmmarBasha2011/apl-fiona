@@ -1,0 +1,20 @@
+{
+  "name": "fiona",
+  "package": "fiona",
+  "version": "1.0.0",
+  "title": "مكتبة fiona — قراءة البيانات المتجهة الجغرافية للغة APL",
+  "description": "قراءة البيانات المتجهة الجغرافية. كلمات عربية للغة APL تلف حزمة fiona.",
+  "entry": "fiona_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fiona"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fiona"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fiona"
+}
